@@ -1,1 +1,35 @@
 
+# ── 업무 데이터: 절대 커밋하지 않음 ──
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+*.csv
+SCM_자동백업/
+*.saving.tmp
+*.saving.tmp.2
+
+# ── 운영 중 생성 파일 ──
+*_log*.txt
+*.log
+invoice_watcher_state*.json
+*.lock
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# ── 편집기·OS ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
