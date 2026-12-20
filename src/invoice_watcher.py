@@ -29,7 +29,7 @@ AUTOMATION_FOLDER = Path(__file__).resolve().parent
 # 제조사 인보이스 및 SCM 엑셀 파일은 기존 위치를 유지합니다.
 INVOICE_FOLDER = DESKTOP / "인보이스 모음"
 SCM_FOLDER = DESKTOP / "컨테이너 이송"
-SCM_FILE_PREFIX = "CLK_수입상품_일정"
+SCM_FILE_PREFIX = "SCM_수입상품_일정"   # 운영 환경의 SCM 파일 이름 앞부분으로 바꿉니다
 SCRIPT_FILE = AUTOMATION_FOLDER / "invoice_auto.py"
 LOG_FILE = AUTOMATION_FOLDER / "invoice_watcher_log.txt"
 

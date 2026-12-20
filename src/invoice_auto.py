@@ -30,7 +30,7 @@ DESKTOP = Path.home() / "Desktop"
 INVOICE_FOLDER = DESKTOP / "인보이스 모음"
 SCM_FOLDER = DESKTOP / "컨테이너 이송"
 
-SCM_FILE_PREFIX = "CLK_수입상품_일정"
+SCM_FILE_PREFIX = "SCM_수입상품_일정"   # 운영 환경의 SCM 파일 이름 앞부분으로 바꿉니다
 # [수정 9] SCM은 매크로 포함 .xlsm으로만 관리합니다. (2026-12-01 결정)
 #          .xlsx 파일은 작업 대상에서 제외하며, 대상 .xlsm 파일은 정확히 1개여야 합니다.
 SCM_EXTENSIONS = (".xlsm",)
